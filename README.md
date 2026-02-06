@@ -1,2 +1,2 @@
 # IOS_project
-ThIs is a watch IOS project
+This is a watch IOS project
